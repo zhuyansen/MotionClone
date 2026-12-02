@@ -1,3 +1,7 @@
+> **Community MIT Mirror:** The original repository `blixvip/MotionClone` is currently returning HTTP 404. This repository is a complete MIT-licensed mirror preserved from `pacb9148/MotionClone` (commit `b2e48b5`, 2026-11-15) with full git history and the original `LICENSE` intact (`Copyright (c) 2026 blixvip and MotionClone contributors`).
+>
+> Security-graded listing on [AgentSkillsHub](https://agentskillshub.top/skill/zhuyansen/MotionClone/).
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/motionclone-wordmark-light.png">

@@ -1,3 +1,7 @@
+> **社区 MIT 完整镜像说明：** 原仓库 `blixvip/MotionClone` 目前已返回 404。本仓库完整保留原版 MIT 许可协议（`LICENSE`）与提交历史（基于 `pacb9148/MotionClone` 截至 `2026-11-15` 的 `b2e48b5` 镜像维护），供开发者继续使用与二次开发。
+>
+> 安全评级与收录页：[AgentSkillsHub](https://agentskillshub.top/skill/zhuyansen/MotionClone/)
+
 [English](README.md) | **简体中文**
 
 <p align="center">
